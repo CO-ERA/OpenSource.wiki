@@ -1,1 +1,1 @@
-[[Delete item|DeleteItem]]
+[[Delete item|Delete Item]]
