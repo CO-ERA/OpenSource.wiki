@@ -4,3 +4,7 @@
 3. Delete the item
 4. Display result
 5. Navigate to <a page>
+
+Useful links:
+
+[Display confirmation message](http://www.codeguru.com/csharp/.net/net_asp/mvc/article.php/c20139/Confirming-Delete-Operations-in-ASPNET-MVC.htm)
